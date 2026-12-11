@@ -1,0 +1,7 @@
+* {
+    bg: #2e344099;
+    surface: #3b425280;
+    fg: #eceff4;
+    accent: #88c0d0;
+    accent2: #bf616a;
+}
