@@ -1,4 +1,4 @@
 return {
-    active_border = rgba(88c0d0ee) rgba(bf616aee) 45deg,
-    inactive_border = rgba(4c566aaa),
+    active_border = { colors = { "rgba(88c0d0ee)", "rgba(81a1c1ee)" }, angle = 45 },
+    inactive_border = "rgba(4c566aaa)",
 }
